@@ -1,0 +1,266 @@
+html{
+  scroll-behavior: smooth;
+}
+body{
+    padding-top: 80px;
+    font-family: 'Playfair Display', serif;
+    background-color: rgb(253, 210, 219);
+}
+.navbar{
+    transition: all 0.3s ease;
+}
+.navbar .logo img{
+    height: 3rem;
+    padding-right: 10px;
+}
+.custom-navbar{
+    background: linear-gradient(90deg,#ff4876,#f63524);
+    backdrop-filter: blur(6px);
+}
+.navbar-brand{
+    font-size: 1.6rem;
+    letter-spacing: 1px;
+}
+.nav-link{
+    font-weight: 500;
+    margin-left: 15px;
+}
+.nav-link:hover{
+    color: #b30000;
+}
+
+#home{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.bg-img{
+    max-width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.bg-img {
+  width: 300vh;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: black;
+  z-index: 2;
+  max-width: 90%;
+  background: rgba(255,255,255,0.4);
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 15px;
+}
+
+.hero-text p {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+#about {
+  padding-top: 80px;
+  padding-bottom: 80px;
+  background: rgb(253, 210, 219); 
+}
+
+.about-container {
+  margin-top: 40px; 
+}
+.about-img img {
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.about-img img:hover {
+  transform: scale(1.03);
+}
+
+.info {
+  padding-left: 30px;
+}
+
+.info h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 36px;
+  color: #f63524;
+  margin-bottom: 20px;
+}
+
+.info p {
+  font-size: 20px;
+  line-height: 1.8;
+  color:black;
+}
+@media (max-width: 768px) {
+  .info {
+    padding-left: 0;
+    margin-top: 30px;
+    text-align: center;
+  }
+
+  .about-img {
+    text-align: center;
+  }
+}
+
+.about-divider {
+  width: 1300px;
+  height: 4px;
+  background: white;
+  border: none;
+  margin: 20px auto 40px;
+  border-radius: 10px;
+}
+
+.dress .heading{
+  font-family: 'Playfair Display', serif;
+  margin-left: 650px;
+    color: #f63524;
+}
+.dress .box-container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+   
+}
+.dress .box-container .box{
+    height: 20rem;
+    width: 30rem;
+    margin: 2rem;
+    border-radius: .5rem;
+    box-shadow: 0 .2rem .5rem #000;
+    overflow: hidden;
+}
+.dress .box-container .box img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    
+}
+.dress .box-container .box img:hover{
+   transform: scale(1.4);
+    
+}
+
+/* footer */
+.footer {
+  background: rgb(254, 200, 212);
+  color: #f63524;
+  padding: 50px 30px 20px;
+}
+
+.footer-logo {
+  width: 90px;
+  margin-bottom: 15px;
+}
+
+.footer p {
+  max-width: 380px;
+  line-height: 1.6;
+  color:#f63524;
+}
+.footer .right {
+  text-align: center;
+}
+
+.footer .right h3 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.footer .right ul {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer ul li {
+  display: inline-block;
+  margin-left: 15px;
+}
+
+.footer ul li a {
+  font-size: 22px;
+  color: black;
+}
+
+.footer ul li a:hover {
+  color: #e74c3c;
+}
+
+.credit {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 14px;
+  color: black;
+}
+
+/* Credit line */
+.credit {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  color: black;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer .col-md-6 {
+    max-width: 100%;
+    margin-bottom: 25px;
+  }
+
+  .footer p {
+    margin: 0 auto;
+  }
+}
+
+
+a{
+  text-decoration: none;
+  color: #f63524;
+}
+ul {
+  margin-top: 20px;
+  margin-right: 25px;
+  display: flex;
+  justify-content: space-evenly;
+}
+.ul li{
+  list-style-type: none;
+  border-radius: 20px;
+  font-size: larger;
+
+}

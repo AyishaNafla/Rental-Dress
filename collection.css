@@ -1,0 +1,106 @@
+html{
+  scroll-behavior: smooth;
+}
+body{
+    padding-top: 80px;
+    font-family: 'Playfair Display', serif;
+    background-color: rgb(253, 210, 219);
+}
+.navbar{
+    transition: all 0.3s ease;
+}
+.navbar .logo img{
+    height: 3rem;
+    padding-right: 10px;
+}
+.custom-navbar{
+    background: linear-gradient(90deg,#ff4876,#f63524);
+    backdrop-filter: blur(6px);
+}
+.navbar-brand{
+    font-size: 1.6rem;
+    letter-spacing: 1px;
+}
+.nav-link{
+    font-weight: 500;
+    margin-left: 15px;
+}
+.nav-link:hover{
+    color: #b30000;
+}
+
+
+.dress-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .dress-card {
+      border: 1px solid white;
+      border-radius: 10px;
+      padding: 10px;
+      text-align: center;
+      background: #fff;
+    }
+
+    .dress-card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .dress-card h3 {
+      margin: 10px 0 5px;
+    }
+
+    .dress-card p {
+      color: #ff4876;
+      font-size: 14px;
+    }
+
+  .about-divider {
+  width: 1300px;
+  height: 4px;
+  background: white;
+  border: none;
+  margin: 20px auto 40px;
+  border-radius: 10px;
+}
+
+    .h1{
+      text-align: center;
+      color: #f63524;
+    }
+
+    .categories{
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+    }
+    .categories button{
+      background-color: #fa9a9a;
+      border-radius: 7px;
+    }
+
+    .categories button:hover{
+      background-color: #f63524;
+    }
+
+.rent{
+  margin-top: 15px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.rent button{
+  margin-bottom: 10px;
+      background-color: #fa9a9a;
+      border-radius: 5px;
+    }
+
+.rent button:hover{
+  background-color: #f63524;
+}

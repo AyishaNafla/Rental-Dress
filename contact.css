@@ -1,0 +1,85 @@
+.navbar{
+    transition: all 0.3s ease;
+}
+.navbar .logo img{
+    height: 3rem;
+    padding-right: 10px;
+}
+.custom-navbar{
+    background: linear-gradient(90deg,#ff4876,#f63524);
+    backdrop-filter: blur(6px);
+}
+.navbar-brand{
+    font-size: 1.6rem;
+    letter-spacing: 1px;
+}
+.nav-link{
+    font-weight: 500;
+    margin-left: 15px;
+}
+.nav-link:hover{
+    color: #b30000;
+}
+
+
+#contact{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   min-height: 100vh;
+
+   background-image: url(images/contact-bg.jpg);
+   background-repeat:no-repeat;
+   background-size: cover;
+   background-position: center;
+}
+.contact{
+  padding: 30px;
+  width: 350px;
+  border-radius: 10px;
+
+  background: rgba(255,255,255,0.4);
+}
+.contact h3{
+  text-align: center;
+  margin-bottom: 20px;
+}
+.contact input,
+.contact textarea{
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0 15px 0;
+  border: 1px solid #ff4876;
+  border-radius: 5px;
+  font-size: 14px;
+}
+.contact p{
+  font: size 20px; ;
+}
+.contact button:hover{
+  background-color: #b30000;
+  cursor: pointer;
+}
+#form button{
+  margin-left: 120px;
+}
+
+
+
+a{
+  text-decoration: none;
+  color: #f63524;
+}
+ul {
+  margin-top: 20px;
+  margin-right: 25px;
+  display: flex;
+  justify-content: space-evenly;
+}
+.ul li{
+  list-style-type: none;
+  background-color: white;
+  border-radius: 20px;
+  font-size: larger;
+
+}

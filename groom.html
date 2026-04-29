@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+    <title>COLLECTIONS</title>
+    <link rel="stylesheet" href="collection.css">
+
+</head>
+<body>
+<!-- navbar -->
+  <nav class="navbar navbar-expand-lg  fixed-top custom-navbar shadow-sm">
+    <div class="container">
+
+      <a href="#" class="logo"><img src="images/logo.jpg" alt="logo"></a>
+      <a class="navbar-brand fw-bold text-white" href="#">FOR YOU</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="main.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="main.html#about">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="main.html#collection">Collections</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+<h1 class="h1">Groom's Collections</h1>
+<hr class="about-divider">
+
+<div class="categories">
+  <button onclick="filterDresses('all')">All</button>
+  <button onclick="filterDresses('suits')">Suits</button>
+  <button onclick="filterDresses('traditional')">Traditional Wears</button>
+</div>
+
+<div class="dress-container">
+
+  <div class="dress-card" data-category="suits">
+    <img src="images/suit1.jpg" alt="Suit">
+    <h3> Plum Tuxedo Suit</h3>
+    <p>Details: Slim fit, satin lapel, modern tone.</p>
+    <p>₹1500 / day</p>
+  </div>
+
+  <div class="dress-card" data-category="traditional">
+    <img src="images/groom1.jpg" alt="Sherwani">
+    <h3>Embroidered Sherwani</h3>
+    <p>Details: Heavy embroidery, formal ceremonial sherwani.</p>
+    <p>₹3000 / day</p>
+  </div>
+
+    <div class="dress-card" data-category="suits">
+    <img src="images/suit2.jpg" alt="Suit">
+    <h3>Navy blue suit</h3>
+    <p>Details: Satin lapel, timeless groom style.</p>
+    <p>₹2000/ day</p>
+  </div>
+
+  <div class="dress-card" data-category="traditional">
+    <img src="images/groom2.jpg" alt="Sherwani">
+    <h3>Contrast Panel Sherwani</h3>
+    <p>Details: White base with dark stole / front panel.</p>
+    <p>₹2500 / day</p>
+  </div>
+
+    <div class="dress-card" data-category="suits">
+    <img src="images/suit3.jpg" alt="Suit">
+    <h3>Black three-piece suit</h3>
+    <p>Details: Jacket + waistcoat + trousers.</p>
+    <p>₹3000 / day</p>
+  </div>
+
+  <div class="dress-card" data-category="traditional">
+    <img src="images/groom3.jpg" alt="Sherwani">
+    <h3>grey long coat</h3>
+    <p>Details: Straight cut, minimal embroidery</p>
+    <p>₹1800 / day</p>
+  </div>
+
+    <div class="dress-card" data-category="suits">
+    <img src="images/suit4.jpg" alt="Suit">
+    <h3>Black & ivory contrast suit</h3>
+    <p>Details: Double tone formal look.</p>
+    <p>₹2500 / day</p>
+  </div>
+
+  <div class="dress-card" data-category="traditional">
+    <img src="images/groom4.jpg" alt="Sherwani">
+    <h3> Black Indo-Western Achkan</h3>
+    <p>Details: Shorter than sherwani, clean royal look.</p>
+    <p>₹1500 / day</p>
+  </div>
+
+    <div class="dress-card" data-category="suits">
+    <img src="images/suit5.jpg" alt="Suit">
+    <h3>White tuxedo</h3>
+    <p>Details: Peak lapel, bold wedding look.</p>
+    <p>₹3000 / day</p>
+  </div>
+
+  <div class="dress-card" data-category="traditional">
+    <img src="images/groom5.jpg" alt="Sherwani">
+    <h3>Designer Sherwan</h3>
+    <p>Details: Rich embroidery, vibrant color.</p>
+    <p>₹2700 / day</p>
+  </div>
+
+</div>
+
+<div class="rent">
+  <p style="font-size:30px ; color: #f63524;">Want to rent out? :</p>
+  <a href="contact.html"><button>Rent out!</button></a>
+</div>
+
+<script src="filter.js"></script>
+
+
+
+
+
+
+</body>
+</html>
